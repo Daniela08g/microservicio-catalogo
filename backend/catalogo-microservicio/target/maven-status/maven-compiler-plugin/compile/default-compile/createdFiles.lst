@@ -1,0 +1,6 @@
+ec\edu\instituto\catalogo\repository\ProductoRepository.class
+ec\edu\instituto\catalogo\resources\JakartaEE11Resource.class
+ec\edu\instituto\catalogo\resources\CorsFilter.class
+ec\edu\instituto\catalogo\resources\ProductoResource.class
+ec\edu\instituto\catalogo\modelo\Producto.class
+ec\edu\instituto\catalogo\JakartaRestConfiguration.class
