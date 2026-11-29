@@ -1,9 +1,9 @@
 # Backend (Maven)
-backend/target/
+**/target/
 
 # Frontend (Node / Vite)
-frontend/node_modules/
-frontend/dist/
+**/node_modules/
+**/dist/
 
 # Otros
 *.log
